@@ -40,8 +40,11 @@ We pay contributors based on their skill level. At SFG, we have the following co
 |---|---|---|---|---|
 | **Associate**  | $35  | $45   | $60  |  $70 |
 |  **Contributor** | $70  | $85  | $105  | $120  |
-|  ** Senior Contributor** | $90  | $105  | $130  | $150  |
+|  **Senior Contributor** | $90  | $105  | $130  | $150  |
 
 ### Guidlines
 * [Writing Guidelines](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Writing-Guidelines)
 * [Source Code Guidelines](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Source-Code-Guidelines)
+
+## Getting Started
+If you would like to start writing for Spring Framework Guru, [checkout this page](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/How-to-Contribute)!
