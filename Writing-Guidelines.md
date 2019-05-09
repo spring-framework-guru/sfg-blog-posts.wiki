@@ -11,9 +11,9 @@ When writing for Spring Framework Guru, please follow these guidelines:
 * Focus on helping the reader. You are guiding them on a clear journey.
 * Be inclusive. Prefer using 'we' over you or I. 
 * Be gender neutral. Use they or them over he or she. 
-* Checkout Grammarly if you are not a native English speaker. 
-* Boomerang for Gmail is another great tool. Respondable will rate the friendliness of your writing. 
-* Target a Flecsh Reading Ease score of 60-70.
+* Checkout [Grammarly](https://www.grammarly.com/) if you are not a native English speaker. 
+* [Boomerang for Gmail](https://www.boomeranggmail.com/) is another great tool. Respondable will rate the friendliness of your writing. 
+* Target a [Flecsh Reading Ease](https://yoast.com/flesch-reading-ease-score/) score of 60-70.
 * Do not copy or plagiarize content from other websites or publications.
 * Any graphics should be of professional quality. (See draw.io for a great free online tool!)
 * Any IDE screenshots should be of IntelliJ. (Dark theme preferred)  
