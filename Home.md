@@ -44,3 +44,4 @@ We pay contributors based on their skill level. At SFG, we have the following co
 
 ### Guidlines
 * [Writing Guidelines](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Writing-Guidelines)
+* [Source Code Guidelines](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Source-Code-Guidelines)
