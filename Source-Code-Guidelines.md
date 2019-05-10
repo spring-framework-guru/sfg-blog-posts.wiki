@@ -1,6 +1,6 @@
 When developing source code for SFG blog posts, please follow these guidelines: 
 * Java version should focus on current LTR release (11), and Java 8 language features or higher. 
-* Do provide link to complete working example in GitHub
+* Do provide link to complete working example in GitHub.
 * For indenting code, use spaces. (Tabs will cause problems with formatting!) 
 * IntelliJ's standard code formatting is preferred. (Available in Community and Ultimate Editions)
 * Follow [Google's Java Style Guide](https://google.github.io/styleguide/javaguide.html) as much as practical.
