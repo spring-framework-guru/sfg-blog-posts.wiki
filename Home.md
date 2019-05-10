@@ -22,7 +22,7 @@ If you would like to publish articles, we offer two ways:
 ### Guest Authors
 If you're growing your programming career, blogging is a great way show potential employers your skills. Many people don't know how to get started. How to setup a blog, set things up for SEO, securing the site, etc.
 
-As a Guest Author for Spring Framework Guru, you can just focus on writing. We take care of hosting the blog. You get to write and exposure to the SFG audience. 
+As a Guest Author for Spring Framework Guru, you can just focus on writing. We take care of hosting the blog. You get to write and have exposure to the SFG audience. 
 
 You get to show future employers your articles published on Spring Framework Guru.
 ### Paid Contributors
@@ -42,7 +42,7 @@ We pay contributors based on their skill level. At SFG, we have the following co
 |  **Contributor** | $70  | $85  | $105  | $120  |
 |  **Senior Contributor** | $90  | $105  | $130  | $150  |
 
-### Guidlines
+### Guidelines
 * [Writing Guidelines](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Writing-Guidelines)
 * [Source Code Guidelines](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Source-Code-Guidelines)
 
