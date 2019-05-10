@@ -1,6 +1,6 @@
 # Write for SFG!
 
-Spring Framework Guru is a website dedicated to helping people learn how to use the Spring Framework. We are always looking for people to contribute great how to articles.
+Spring Framework Guru is a website dedicated to helping people learn how to use the Spring Framework. We are always looking for people to contribute great how-to articles.
 
 ## Topics of Interest
 * Anything related to the Spring Framework!
