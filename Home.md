@@ -16,7 +16,7 @@ Spring Framework Guru is a website dedicated to helping people learn how to use 
 
 ## Guest Contributions
 If you would like to publish articles, we offer two ways:
-* **Guest Author** - Not paid, but published under your name.
+* **Guest Author** - Not paid, but published under your name
 * **Paid Contributor** - Paid contribution, but published under 'SFG Author'
 
 ### Guest Authors
