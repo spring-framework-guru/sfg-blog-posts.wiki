@@ -97,8 +97,7 @@ To select a category:
 4. On the page preview, ensure that the selected category(s) are displayed below the post title.
 
 #### I could not find relevant categories for my blog post.
-In SFG WordPress, each post is associated with one or more categories. Categories are displayed below the post title when the post is published.
-There are predefined categories that you can find in the WordPress Editor. If you do not find a relevant category for your post, you can also add your category.
+If you do not find a relevant category for your post, you can also add your category.
 To add a category:
 1. Locate the **Categories** pane on the right side of the WordPress Editor. 
 2. Click the **Add New Category** link.
