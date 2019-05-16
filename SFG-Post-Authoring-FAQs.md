@@ -14,6 +14,7 @@ Although Wordpress will keep saving drafts of your post, you can, at any time, c
 * [How to add an image to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-an-image-to-a-blog-post)
 * [How to add links to external resources?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-links-to-external-resources)
 * [How to select categories for a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-select-categories-for-a-blog-post)
+* [I could not find relevant categories for my blog post](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#i-could-not-find-relevant-categories-for-my-blog-post)
 
 #### How to start a new blog post?
 To start a new blog post:
@@ -95,7 +96,7 @@ To select a category:
 3. Click the **Preview** button.
 4. On the page preview, ensure that the selected category(s) are displayed below the post title.
 
-#### I could not find relevant categories for my blog post?
+#### I could not find relevant categories for my blog post.
 In SFG WordPress, each post is associated with one or more categories. Categories are displayed below the post title when the post is published.
 There are predefined categories that you can find in the WordPress Editor. If you do not find a relevant category for your post, you can also add your category.
 To add a category:
