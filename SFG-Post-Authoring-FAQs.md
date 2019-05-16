@@ -13,6 +13,7 @@ Although Wordpress will keep saving drafts of your post, you can, at any time, c
 * [How to resize the code editor to control the amount of code to display?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-resize-the-code-editor-to-control-the-amount-of-code-to-display)
 * [How to add an image to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-an-image-to-a-blog-post)
 * [How to add links to external resources?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-links-to-external-resources)
+* [How to select categories for a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-select-categories-for-a-blog-post)
 
 #### How to start a new blog post?
 To start a new blog post:
@@ -84,3 +85,26 @@ To add a link to an external resource:
 5. Click the **Add Link** button.
 6. Click the **Preview** button.
 7. On the page preview, click the hyperlink to ensure that the resource opens in a new tab on the browser.
+
+#### How to select categories for a blog post?
+In SFG WordPress, each post is associated with one or more categories. Categories are displayed below the post title when the post is published.
+There are predefined categories that you can find in the WordPress Editor. 
+To select a category:
+1. Locate the **Categories** pane on the right side of the WordPress Editor. 
+2. Select the categories you want to associate the post with.
+3. Click the **Preview** button.
+4. On the page preview, ensure that the selected category(s) are displayed below the post title.
+
+#### I could not find relevant categories for my blog post?
+In SFG WordPress, each post is associated with one or more categories. Categories are displayed below the post title when the post is published.
+There are predefined categories that you can find in the WordPress Editor. If you do not find a relevant category for your post, you can also add your category.
+To add a category:
+1. Locate the **Categories** pane on the right side of the WordPress Editor. 
+2. Click the **Add New Category** link.
+3. Type the category name in the text field.
+4. Select the parent category from the **Parent Category** drop-down list.
+5. Click the **Add New Category** button.
+6. Select the category you added.
+7. Click the **Preview** button.
+8. On the page preview, ensure that the selected category(s) are displayed below the post title.
+
