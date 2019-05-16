@@ -6,9 +6,17 @@ Although Wordpress will keep saving drafts of your post, you can, at any time, c
 
 ## Common Problems and FAQs
 * [How to start a new blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Wordpress-Authoring-FAQs#how-to-start-a-new-blog-post)
-
+* [What are the different types of code I can add to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Wordpress-Authoring-FAQs#what-are-the-different-types-of-code-I-can-add-to-a-blog-post)
 #### How to start a new blog post?
 To start a new blog post:
 1. [Log in](https://springframework.guru/wp-admin/) to WordPress.
 2. On the left pane of the WordPress Admin Dashboard, click Add New. The Add New Post page appears where you can start writing your post.
+
+#### What are the different types of code I can add to a blog post?
+There are three types of code that you can use in SFG Blog Posts:
+
+* **Code Snippets**: Small piece of code taken from the code file. For example, a dependency declaration of a pom.xml is a code snippet. 
+* **Code Listing**: The complete code listing of a file. For example, the complete pom.xml is a Code Listing. Code Listings are not pasted directly in the WordPress Editor. Instead, you would provide the github link of the listing. This is to ensure that any later updates on the code listing get reflected in the blog post.
+* **Output Snippets**: Output of applications and tools. For example, console output on running a program, output on the IntelliJ Terminal, and so on. You typically use Output Snippets when you want to highlight a part of the Output instead of adding a screenshot of it. Note that unlike Code Snippets, Output Snippets are not syntax highlighted
+
 
