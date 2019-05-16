@@ -26,7 +26,7 @@ There are three types of code that you can use in SFG Blog Posts:
 
 * **Code Snippets**: Small piece of code taken from the code file. For example, a dependency declaration of a pom.xml is a code snippet. 
 * **Code Listing**: The complete code listing of a file. For example, the complete pom.xml is a Code Listing. Code Listings are not pasted directly in the WordPress Editor. Instead, you provide the GitHub link of the listing. This is to ensure that any later updates on the code listing get reflected in the blog post.
-* **Output Snippets**: Output of applications and tools. For example, console output on running a program, output on the IntelliJ Terminal, and so on. You typically use Output Snippets when you want to highlight a part of the Output instead of adding a screenshot of it. Note that unlike Code Snippets, Output Snippets are not syntax highlighted
+* **Output Snippets**: Output of applications and tools. For example, console output on running a program, output on the IntelliJ Terminal, and so on. You typically use Output Snippets when you want to highlight a part of the Output instead of adding a screenshot of it. Note that unlike Code Snippets, Output Snippets are not syntax highlighted.
 
 #### How to add a Code Snippet to a blog post?
 To add a Code Snippet to a blog post:
@@ -39,9 +39,9 @@ To add a Code Snippet to a blog post:
 #### How to add a Code Listing to a blog post?
 
 To add a Code Listing to a blog:
-1. Copy the github URL of the file. For example: `https://github.com/spring-framework-guru/sfg-blog-posts/blob/master/pom.xml`
+1. Copy the github URL of the file. For example: `https://github.com/spring-framework-guru/sfg-blog-posts/blob/master/pom.xml`.
 2. In the URL, change `github.com` to `raw.github.com`.
-3. Delete `blob` in the URL
+3. Delete `blob` in the URL.
 4. The update URL should be this.
     `https://raw.github.com/spring-framework-guru/sfg-blog-posts/master/pom.xml`
 5. Click on the Wordpress Editor where you want to insert the Code Listing.
@@ -97,7 +97,7 @@ To select a category:
 4. On the page preview, ensure that the selected category(s) are displayed below the post title.
 
 #### I could not find relevant categories for my blog post.
-If you do not find a relevant category for your post, you can also add your category.
+If you do not find a relevant category for your post, you can add your category.
 To add a category:
 1. Locate the **Categories** pane on the right side of the WordPress Editor. 
 2. Click the **Add New Category** link.
