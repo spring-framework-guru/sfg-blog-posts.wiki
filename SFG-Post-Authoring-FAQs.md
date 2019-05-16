@@ -12,6 +12,7 @@ Although Wordpress will keep saving drafts of your post, you can, at any time, c
 * [How to add an Output Snippet to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-an-output-snippet-to-a-blog-post)
 * [How to resize the code editor to control the amount of code to display?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-resize-the-code-editor-to-control-the-amount-of-code-to-display)
 * [How to add an image to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-an-image-to-a-blog-post)
+* [How to add links to external resources?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-links-to-external-resources)
 
 #### How to start a new blog post?
 To start a new blog post:
@@ -73,3 +74,13 @@ To add an image to a blog post:
 6. Add a description of the image in the **Description** text field. 
 7. Click the **Insert into post** button.
 8. Click the **Preview button** to ensure that the image is being displayed as expected.
+
+#### How to add links to external resources?
+To add a link to an external resource:
+1. In the WordPress Editor, select the text that you want to convert to a hyperlink.
+2. Click the **link** button.
+3. Add the URL of the link resource in the **URL** text field.
+4. Select the **Open link in a new tab** checkbox.
+5. Click the **Add Link** button.
+6. Click the **Preview** button.
+7. On the page preview, click the hyperlink to ensure that the resource opens in a new tab on the browser.
