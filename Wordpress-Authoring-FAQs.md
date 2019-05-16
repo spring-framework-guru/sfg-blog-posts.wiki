@@ -7,6 +7,7 @@ Although Wordpress will keep saving drafts of your post, you can, at any time, c
 ## Common Problems and FAQs
 * [How to start a new blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Wordpress-Authoring-FAQs#how-to-start-a-new-blog-post)
 * [What are the different types of code I can add to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Wordpress-Authoring-FAQs#what-are-the-different-types-of-code-I-can-add-to-a-blog-post)
+* [How to add a Code Snippet to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Wordpress-Authoring-FAQs#how-to-add-a-code-snippet-to-a-blog-post)
 #### How to start a new blog post?
 To start a new blog post:
 1. [Log in](https://springframework.guru/wp-admin/) to WordPress.
@@ -19,4 +20,11 @@ There are three types of code that you can use in SFG Blog Posts:
 * **Code Listing**: The complete code listing of a file. For example, the complete pom.xml is a Code Listing. Code Listings are not pasted directly in the WordPress Editor. Instead, you would provide the github link of the listing. This is to ensure that any later updates on the code listing get reflected in the blog post.
 * **Output Snippets**: Output of applications and tools. For example, console output on running a program, output on the IntelliJ Terminal, and so on. You typically use Output Snippets when you want to highlight a part of the Output instead of adding a screenshot of it. Note that unlike Code Snippets, Output Snippets are not syntax highlighted
 
+#### How to add a Code Snippet to a blog post?
+To add a Code Snippet to a blog post:
+1. Click on the WordPress Editor where you want to insert the Code Snippet.
+2. Click the **Crayon** button.
+3. Paste the code snippet in the **Code** text box.
+4. Ensure **Default** is selected in the **Language** drop-down list, accept the other default settings, and click **Add**.
+5. Click the **Preview** button to ensure that the code snippet is being displayed as expected.
 
