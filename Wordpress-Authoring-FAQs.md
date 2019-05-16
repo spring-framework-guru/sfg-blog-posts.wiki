@@ -8,6 +8,8 @@ Although Wordpress will keep saving drafts of your post, you can, at any time, c
 * [How to start a new blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Wordpress-Authoring-FAQs#how-to-start-a-new-blog-post)
 * [What are the different types of code I can add to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Wordpress-Authoring-FAQs#what-are-the-different-types-of-code-I-can-add-to-a-blog-post)
 * [How to add a Code Snippet to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Wordpress-Authoring-FAQs#how-to-add-a-code-snippet-to-a-blog-post)
+* [How to add a Code Listing to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Wordpress-Authoring-FAQs#how-to-add-a-code-listing-to-a-blog-post)
+* [How to add an Output Snippet to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Wordpress-Authoring-FAQs#how-to-add-an-output-snippet-to-a-blog-post)
 #### How to start a new blog post?
 To start a new blog post:
 1. [Log in](https://springframework.guru/wp-admin/) to WordPress.
@@ -17,7 +19,7 @@ To start a new blog post:
 There are three types of code that you can use in SFG Blog Posts:
 
 * **Code Snippets**: Small piece of code taken from the code file. For example, a dependency declaration of a pom.xml is a code snippet. 
-* **Code Listing**: The complete code listing of a file. For example, the complete pom.xml is a Code Listing. Code Listings are not pasted directly in the WordPress Editor. Instead, you would provide the github link of the listing. This is to ensure that any later updates on the code listing get reflected in the blog post.
+* **Code Listing**: The complete code listing of a file. For example, the complete pom.xml is a Code Listing. Code Listings are not pasted directly in the WordPress Editor. Instead, you provide the GitHub link of the listing. This is to ensure that any later updates on the code listing get reflected in the blog post.
 * **Output Snippets**: Output of applications and tools. For example, console output on running a program, output on the IntelliJ Terminal, and so on. You typically use Output Snippets when you want to highlight a part of the Output instead of adding a screenshot of it. Note that unlike Code Snippets, Output Snippets are not syntax highlighted
 
 #### How to add a Code Snippet to a blog post?
@@ -28,3 +30,23 @@ To add a Code Snippet to a blog post:
 4. Ensure **Default** is selected in the **Language** drop-down list, accept the other default settings, and click **Add**.
 5. Click the **Preview** button to ensure that the code snippet is being displayed as expected.
 
+#### How to add a Code Listing to a blog post?
+
+To add a Code Listing to a blog:
+1. Copy the github URL of the file. For example: `https://github.com/spring-framework-guru/sfg-blog-posts/blob/master/pom.xml`
+2. In the URL, change `github.com` to `raw.github.com`.
+3. Delete `blob` in the URL
+4. The update URL should be this.
+    `https://raw.github.com/spring-framework-guru/sfg-blog-posts/master/pom.xml`
+5. Click on the Wordpress Editor where you want to insert the Code Listing.
+6. Click the **Crayon** button.
+7. Copy the updated URL in the **URL** text field.
+8. Ensure **Default** is selected in the **Language** drop-down list, accept the other default settings, and click **Add**.
+9. Click the **Preview** button to ensure that the code snippet is being displayed as expected.
+#### How to add an Output Snippet to a blog post?
+To add an Output Snippet to a blog post:
+1. Click on the Wordpress Editor where you want to insert the Output Snippet.
+2. Click the **Crayon** button.
+3. Paste the output snippet in the** Code** text box.
+4. Click the **Don’t Highlight** checkbox at the top right of the Crayon Editor.
+5. Click the **Preview** button to ensure that the output snippet is being displayed as expected _without syntax highlighting_.
