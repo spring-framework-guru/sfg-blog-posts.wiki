@@ -11,6 +11,8 @@ Although Wordpress will keep saving drafts of your post, you can, at any time, c
 * [How to add a Code Listing to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Wordpress-Authoring-FAQs#how-to-add-a-code-listing-to-a-blog-post)
 * [How to add an Output Snippet to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Wordpress-Authoring-FAQs#how-to-add-an-output-snippet-to-a-blog-post)
 * [How to resize the code editor to control the amount of code to display?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Wordpress-Authoring-FAQs#how-to-resize-the-code-editor-to-control-the-amount-of-code-to-display)
+* [How to add an image to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Wordpress-Authoring-FAQs#how-to-add-an-image-to-a-blog-post)
+
 #### How to start a new blog post?
 To start a new blog post:
 1. [Log in](https://springframework.guru/wp-admin/) to WordPress.
@@ -60,3 +62,14 @@ To resize the code display box:
 2. In the **Metrics** field, select the **Height** check box and accept the other default settings.
 3. Click **Add**.
 4. Click the **Preview** button to ensure that the code is being displayed as expected.
+
+#### How to add an image to a blog post?
+To add an image to a blog post:
+1. Click on the Wordpress Editor window where you want to insert the image.
+2. Click the **Add Media** button.
+3. Click the **Upload Files** tab.
+4. Drag and drop the image file to add or click the **Select Files** button to select the file from your computer.
+5. Once the upload completes, add an alternate text for the image in the **Alt Text** text field. 
+6. Add a description of the image in the **Description** text field. 
+7. Click the **Insert into post** button.
+8. Click the **Preview button** to ensure that the image is being displayed as expected.
