@@ -5,13 +5,13 @@ While authoring blog posts, ensure you **DON’T** click the **Publish** button.
 Although Wordpress will keep saving drafts of your post, you can, at any time, click on the Save Draft button to save a draft of the post.
 
 ## Common Problems and FAQs
-* [How to start a new blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Wordpress-Authoring-FAQs#how-to-start-a-new-blog-post)
-* [What are the different types of code I can add to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Wordpress-Authoring-FAQs#what-are-the-different-types-of-code-I-can-add-to-a-blog-post)
-* [How to add a Code Snippet to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Wordpress-Authoring-FAQs#how-to-add-a-code-snippet-to-a-blog-post)
-* [How to add a Code Listing to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Wordpress-Authoring-FAQs#how-to-add-a-code-listing-to-a-blog-post)
-* [How to add an Output Snippet to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Wordpress-Authoring-FAQs#how-to-add-an-output-snippet-to-a-blog-post)
-* [How to resize the code editor to control the amount of code to display?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Wordpress-Authoring-FAQs#how-to-resize-the-code-editor-to-control-the-amount-of-code-to-display)
-* [How to add an image to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/Wordpress-Authoring-FAQs#how-to-add-an-image-to-a-blog-post)
+* [How to start a new blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-start-a-new-blog-post)
+* [What are the different types of code I can add to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#what-are-the-different-types-of-code-I-can-add-to-a-blog-post)
+* [How to add a Code Snippet to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-a-code-snippet-to-a-blog-post)
+* [How to add a Code Listing to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-a-code-listing-to-a-blog-post)
+* [How to add an Output Snippet to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-an-output-snippet-to-a-blog-post)
+* [How to resize the code editor to control the amount of code to display?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-resize-the-code-editor-to-control-the-amount-of-code-to-display)
+* [How to add an image to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-an-image-to-a-blog-post)
 
 #### How to start a new blog post?
 To start a new blog post:
