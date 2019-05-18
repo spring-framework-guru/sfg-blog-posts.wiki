@@ -116,7 +116,7 @@ In a blog post, Inline code, class names, method names, keywords, and so on shou
 
 `<span class="theme:classic lang:default decode:true crayon-inline">LinkedList</span>`
 #### How to add tables to a blog post?
-You can use the [table], [table_tr], [table_td] constructs to add a table to a blog post.
+You can use the [table], [table_tr], [table_td] constructs to add a table to a blog post.  
 Example:  
 `[table width="30%" column_widths="40%|30%|30%" border="1"]
    [table_tr]
