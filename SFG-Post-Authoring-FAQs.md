@@ -20,7 +20,7 @@ Although Wordpress will keep saving drafts of your post, you can, at any time, c
 #### How to start a new blog post?
 To start a new blog post:
 1. [Log in](https://springframework.guru/wp-admin/) to WordPress.
-2. On the left pane of the WordPress Admin Dashboard, click Add New. The Add New Post page appears where you can start writing your post.
+2. On the left pane of the WordPress Admin Dashboard, click Posts->Add New. The Add New Post page appears where you can start writing your post.
 
 #### What are the different types of code I can add to a blog post?
 There are three types of code that you can use in SFG Blog Posts:
