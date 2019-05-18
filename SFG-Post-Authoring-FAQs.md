@@ -15,6 +15,7 @@ Although Wordpress will keep saving drafts of your post, you can, at any time, c
 * [How to add links to external resources?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-links-to-external-resources)
 * [How to select categories for a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-select-categories-for-a-blog-post)
 * [I could not find relevant categories for my blog post](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#i-could-not-find-relevant-categories-for-my-blog-post)
+* [How to highlight inline code in a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-highlight-inline-code-in-a-blog-post)
 
 #### How to start a new blog post?
 To start a new blog post:
@@ -62,7 +63,7 @@ The standard maximum height of the code display box is 500 pixels.
 
 To resize the code display box:
 1. After adding your code in the Crayon Editor, scroll down to the **Settings** section.
-2. In the **Metrics** field, select the **Height** check box and accept the other default settings.
+2. In the **Metrics** field, select the **Height** checkbox and accept the other default settings.
 3. Click **Add**.
 4. Click the **Preview** button to ensure that the code is being displayed as expected.
 
@@ -108,3 +109,8 @@ To add a category:
 7. Click the **Preview** button.
 8. On the page preview, ensure that the selected category(s) are displayed below the post title.
 
+#### How to highlight inline code in a blog post?
+
+In a blog post, Inline code, class names, method names, keywords, and so on should be highlighted using this <span> tag. 
+
+`<span class="theme:classic lang:default decode:true crayon-inline">LinkedList</span>`
