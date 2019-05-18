@@ -16,6 +16,7 @@ Although Wordpress will keep saving drafts of your post, you can, at any time, c
 * [How to select categories for a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-select-categories-for-a-blog-post)
 * [I could not find relevant categories for my blog post](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#i-could-not-find-relevant-categories-for-my-blog-post)
 * [How to highlight inline code in a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-highlight-inline-code-in-a-blog-post)
+* [How to add tables to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-tables-to-a-blog-post)
 
 #### How to start a new blog post?
 To start a new blog post:
@@ -114,3 +115,12 @@ To add a category:
 In a blog post, Inline code, class names, method names, keywords, and so on should be highlighted using this <span> tag. 
 
 `<span class="theme:classic lang:default decode:true crayon-inline">LinkedList</span>`
+#### How to add tables to a blog post?
+You can use the `[table]`, `[table_tr]`, `[table_td]` constructs to add a table to a blog post.
+Example:
+`[table width="30%" column_widths="40%|30%|30%" border="1"]`
+`[table_tr]`
+ `[table_td]Operation[/table_td][table_td]ArrayList[/table_td][table_td]LinkedList[/table_td][/table_tr]`
+`[table_tr][table_td]<span class="theme:classic lang:default decode:true crayon-inline">get(int index)</span>[/table_td][table_td]Runs in constant time i.e <span class="theme:classic lang:default decode:true crayon-inline">O(1)</span>[/table_td][table_td]Runs proportionately to the amount of data because it has to traverse the list from the beginning or end (whichever is closer) to get to the n-th element. A time complexity of <span class="theme:classic lang:default decode:true crayon-inline">O(n)</span>, on average. However, for <span class="theme:classic lang:default decode:true crayon-inline">index =0</span>, it is <span class="theme:classic lang:default decode:true crayon-inline">O(1)</span>[/table_td]`
+`[/table_tr]`
+`[/table]`
