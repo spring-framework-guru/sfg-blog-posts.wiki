@@ -118,9 +118,9 @@ In a blog post, Inline code, class names, method names, keywords, and so on shou
 #### How to add tables to a blog post?
 You can use the `[table]`, `[table_tr]`, `[table_td]` constructs to add a table to a blog post.
 Example:
-`[table width="30%" column_widths="40%|30%|30%" border="1"]`
-`[table_tr]`
- `[table_td]Operation[/table_td][table_td]ArrayList[/table_td][table_td]LinkedList[/table_td][/table_tr]`
-`[table_tr][table_td]<span class="theme:classic lang:default decode:true crayon-inline">get(int index)</span>[/table_td][table_td]Runs in constant time i.e <span class="theme:classic lang:default decode:true crayon-inline">O(1)</span>[/table_td][table_td]Runs proportionately to the amount of data because it has to traverse the list from the beginning or end (whichever is closer) to get to the n-th element. A time complexity of <span class="theme:classic lang:default decode:true crayon-inline">O(n)</span>, on average. However, for <span class="theme:classic lang:default decode:true crayon-inline">index =0</span>, it is <span class="theme:classic lang:default decode:true crayon-inline">O(1)</span>[/table_td]`
-`[/table_tr]`
-`[/table]`
+`[table width="30%" column_widths="40%|30%|30%" border="1"]
+[table_tr]
+ [table_td]Operation[/table_td][table_td]ArrayList[/table_td][table_td]LinkedList[/table_td][/table_tr]
+[table_tr][table_td]<span class="theme:classic lang:default decode:true crayon-inline">get(int index)</span>[/table_td][table_td]Runs in constant time i.e <span class="theme:classic lang:default decode:true crayon-inline">O(1)</span>[/table_td][table_td]Runs proportionately to the amount of data because it has to traverse the list from the beginning or end (whichever is closer) to get to the n-th element. A time complexity of <span class="theme:classic lang:default decode:true crayon-inline">O(n)</span>, on average. However, for <span class="theme:classic lang:default decode:true crayon-inline">index =0</span>, it is <span class="theme:classic lang:default decode:true crayon-inline">O(1)</span>[/table_td]
+[/table_tr]
+[/table]`
