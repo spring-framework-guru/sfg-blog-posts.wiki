@@ -46,11 +46,11 @@ This service class will be invoked when the spring boot application runs and the
 **Example**
 When the spring boot application runs, the Spring Framework calls the @PostConstruct method. The code inside the @PostConstruct method loads the data of books into the HSQL database.  
 
-## Item 9: Links to Resources
+## Item 9: Check for Links to Resources
 Provide relevant Cross-links pointing to existing Spring Framework Guru Blogs or external content.   
 Ensure all links open in a new tab. To do so, click on the link, and then click the **Edit** button, and then **Link options**. In the dialog box that appears, ensure that the **Open link in a new tab** checkbox is selected.
 
-## Item 10: Spell and Grammer Check
+## Item 10: Check for Spelling, Grammer, and Phrasing Issues
 Install "Grammarly for Chrome" to fix any typos, grammatical errors, phrasing errors.
 
 ## Finally
