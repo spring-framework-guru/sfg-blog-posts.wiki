@@ -3,8 +3,8 @@
 Ensure headings are structured with HTML semantic heading tags. In a post, the title goes in h1 heading. So your post content is structured starting from h2. Ensure all headings are in title case_.
 
 ## Item 2: Check Inline Code  
-Ensure all inline code are properly formatted. Inline code language should Be Java and the theme should be Git.  
-You can click the inline code and then select the **Code Settings** button. In the **Code Settings** dialog box, select **Java** from the **Language** drop-down list and **Git** from the **Theme** drop-down list. And then click OK. The generated code (that you can check by clicking **Text (HTML)**) should be.
+Ensure all inline code are properly formatted. Inline code language should Be Java and the theme should be Git.    
+You can click the inline code and then select the **Code Settings** button. In the **Code Settings** dialog box, select **Java** from the **Language** drop-down list and **Git** from the **Theme** drop-down list. And then click OK. The generated code (that you can check by clicking **Text (HTML)**) should be.  
 `<code class="EnlighterJSRAW" data-enlighter-language="java" data-enlighter-theme="git">Im inline Code</code>`
 
 ## Item 3: Check Block Code  
