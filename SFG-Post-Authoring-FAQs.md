@@ -7,7 +7,7 @@ Although Wordpress will keep saving drafts of your post, you can, at any time, c
 ## Common Problems and FAQs
 * [How to start a new blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-start-a-new-blog-post)
 * [What are the different types of code I can add to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#what-are-the-different-types-of-code-I-can-add-to-a-blog-post)
-* [How to add inline code in a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-inline-code-in-a-blog-post)
+* [How to add Inline Code in a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-inline-code-in-a-blog-post)
 * [How to add a Block Code to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-a-block-code-to-a-blog-post)
 * [How to add an Output Snippet to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-an-output-snippet-to-a-blog-post)
 * [How to add an image to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-an-image-to-a-blog-post)
@@ -24,28 +24,28 @@ To start a new blog post:
 
 #### What are the different types of code I can add to a blog post?
 There are three types of code that you can use in SFG Blog Posts:
-* **Inline Code**: Inline code are language keywords, class names, interface names, and method names that we use while writing content.
-* **Block Code**: Small piece of relevant code taken from the code file or the complete code of a file. For example, a dependency declaration of a pom.xml is a block code. Similarly, the complete pom.xml code is also a block code. The UI displays Block Code in a code display box with syntax highlight. 
+* **Inline Code**: Inline Code are language keywords, class names, interface names, and method names that we use while writing content.
+* **Block Code**: Small piece of relevant code taken from the code file or the complete code of a file. For example, a dependency declaration of a pom.xml is a Block Code. Similarly, the complete pom.xml code is also a Block Code. The UI displays Block Code in a code display box with syntax highlight. 
 * **Output Snippet**: Output of applications and tools. For example, console output on running a program, output on the IntelliJ Terminal, and so on. You typically use Output Snippets when you want to highlight a part of the Output instead of adding a screenshot of it. Note that unlike Block Code, Output Snippets are not syntax highlighted.
 .
-#### How to add inline code in a blog post?
-To add inline code to a blog post:
-1. In the Visual Editor, click  the position you want to insert the inline code snippet
+#### How to add Inline Code in a blog post?
+To add Inline Code to a blog post:
+1. In the Visual Editor, click the position you want to insert the Inline Code.
 2. Click on the Code Insert button on the upper right of the toolbar.
 3. Paste your snippet into the text-area.
 4. Select **Java** from the **Language** drop-down list.
 5. Select **Inline-Code** from the **Mode** drop-down list.
 6. Ensure that the **Left-Align-Indentation** checkbox is selected.
 7. Click **OK**.
-8. Click the formatted inline code in the Visual Editor, and then click the Code Settings button on the upper right of the toolbar.
+8. Click the formatted Inline Code in the Visual Editor, and then click the Code Settings button on the upper right of the toolbar.
 9. Ensure **Git** is selected from the **Theme** drop-down list.
-10. Click OK. The formatted inline code (that you can check by clicking Text (HTML)) should be in this format.  
+10. Click OK. The formatted Inline Code (that you can check by clicking Text (HTML)) should be in this format.  
 `<code class="EnlighterJSRAW" data-enlighter-language="java" data-enlighter-theme="git">Im inline Code</code>`
-11. Click the **Preview** button to ensure that the code snippet is being displayed as expected.
+11. Click the **Preview** button to ensure that the Inline Code is being displayed as expected.
 
 #### How to add a Block Code to a blog post?
-To add a code block to a blog post:
-1. In the Visual Editor, click the position you want to insert the code block.
+To add Block Code to a blog post:
+1. In the Visual Editor, click the position you want to insert the Block Code.
 2. Click on the Code Insert button on the upper right of the toolbar.
 3. Paste your code into the text-area.
 4. Select **Java** from the **Language** drop-down list.
@@ -54,24 +54,24 @@ To add a code block to a blog post:
 7. Click **OK**.
 8. Click the code box in the Visual Editor code display box, and then click the Code Settings button on the upper right of the toolbar.
 9. Ensure **Git** is selected from the **Theme** drop-down list.
-10. Click OK. The Code Block (that you can check by clicking Text (HTML)) should be in this format.  
+10. Click OK. The Block Code (that you can check by clicking Text (HTML)) should be in this format.  
 `<pre class="EnlighterJSRAW" data-enlighter-language="java" data-enlighter-theme="git">Im inline Code</pre>`
 11. Click the **Preview** button to ensure that the Block Code is being displayed as expected.
 
 #### How to add an Output Snippet to a blog post?
 To add an Output Snippet to a blog post:
-1. In the Visual Editor, click the position you want to insert the output snippet.
+1. In the Visual Editor, click the position you want to insert the Output Snippet.
 2. Click on the Code Insert button on the upper right of the toolbar.
-3. Paste your output snippet into the text-area.
+3. Paste your Output Snippet into the text-area.
 4. Select **Java** from the **Language** drop-down list.
 5. Select **Block-Code** from the **Mode** drop-down list.
 6. Ensure that the **Left-Align-Indentation** checkbox is selected.
 7. Click **OK**.
-8. Click the output snippet in the Visual Editor code display box, and then click the Code Settings button on the upper right of the toolbar.
+8. Click the Output Snippet in the Visual Editor code display box, and then click the Code Settings button on the upper right of the toolbar.
 9. Ensure **Git** is selected from the **Theme** drop-down list.
 10. Unselect the **Show Linenumbers** check-box.
 10. Click OK. The Output Snippet (that you can check by clicking Text (HTML)) should be in this format.  
-`<pre class="EnlighterJSRAW" data-enlighter-language="java" data-enlighter-theme="git" data-enlighter-linenumbers="false">Im Output Code Snippet</pre>`
+`<pre class="EnlighterJSRAW" data-enlighter-language="java" data-enlighter-theme="git" data-enlighter-linenumbers="false">Im Output Snippet</pre>`
 11. Click the **Preview** button to ensure that the Output Snippet is being displayed as expected.
 
 
