@@ -28,7 +28,7 @@ Ensure all code snippets, images, lists, tables, and so on have a lead in line i
 
  
 ## Item 5: Check for Explanations
-Check that code snippet are adequately explained. The explanation should come after the code snippet. For code snippets, Feel free to refer to line numbers. The same holds true for images.
+Check that code snippet are adequately explained. The explanation should come after the code snippet. For code snippets, feel free to refer to line numbers. The same holds true for images.
 
 ## Item 5: Check for Lengthy Sentences
 Break lengthy sentences and break into smaller concise sentences.
