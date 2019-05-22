@@ -8,11 +8,11 @@ You can click the inline code and then select the **Code Settings** button. In t
 `<code class="EnlighterJSRAW" data-enlighter-language="java" data-enlighter-theme="git">Im inline Code</code>`
 
 ## Item 3: Check Block Code  
-Ensure all code blocks are properly formatted. Block code language should Be Java and the theme should be Git.
+Ensure all code blocks are properly formatted. Block code language should Be Java and the theme should be Git.  
 You can click the code block, and click the edit icon in the code window.
 In the **Code Settings** dialog box, select **Java** from the **Language** drop-down list and **Git** from the **Theme** drop-down list.  Ensure **Show Linenumbers** check box is selected.
-And then click **OK**. 
-The generated code (that you can check by clicking **Text (HTML)**) should be.
+And then click **OK**.   
+The generated code (that you can check by clicking **Text (HTML)**) should be.  
 `<pre class="EnlighterJSRAW" data-enlighter-language="java" data-enlighter-theme="git">Your Block Code</pre>`
 
 ## Item 4: Check for Acronyms
