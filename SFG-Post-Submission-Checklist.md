@@ -33,18 +33,17 @@ Ensure all code snippets, images, lists, tables, and so on have a lead in line i
 * The components of MVC are:
 * This table explains the difference between Spring and Java EE.
 
- 
 ## Item 7: Check for Explanations
 Check that code snippet are adequately explained. The explanation should come after the code snippet. For code snippets, feel free to refer to line numbers. The same holds true for images.
 
-## Item 8: Check for Lengthy Sentences
-Break lengthy sentences and break into smaller concise sentences.
+## Item 8: Check Readability 
+Below the post is a `Yoast SEO` block. This will evaluate the readability of your post. Focus on any issues flagged. Pay attention to the [Flesch Reading Ease](https://yoast.com/academy/seo-copywriting-training/flesch-reading-ease/#utm_source=yoast-seo). Blog readers want easy reads. Target a score of 60-70.
 
-**Non Example**
-This service class will be invoked when the spring boot application runs and the logic which is written using the @PostConstruct will be executed where it will load the data of Books into our HSQL database first which can be queried later by the front-end applications.
+**Bad Example**
+This service class will be invoked when the Spring Boot application runs and the logic which is written using the @PostConstruct annotated method will be executed where it will load the data of Books into our HSQL database first which can be queried later by the front-end applications.
 
-**Example**
-When the spring boot application runs, the Spring Framework calls the @PostConstruct method. The code inside the @PostConstruct method loads the data of books into the HSQL database.  
+**Good Example**
+The `@PostConstuct` method is executed when the Spring Boot Application starts. Execution of the `@PostConstruct` method will load the book data into the HSQL database.
 
 ## Item 9: Check for Links to Resources
 Provide relevant Cross-links pointing to existing Spring Framework Guru Blogs or external content.   
@@ -52,6 +51,12 @@ Ensure all links open in a new tab. To do so, click on the link, and then click 
 
 ## Item 10: Check for Spelling, Grammer, and Phrasing Issues
 Install "Grammarly for Chrome" to fix any typos, grammatical errors, phrasing errors.
+
+## Item 11: Add Snippet 
+In Yoast SEO, edit the snippet. This is the short preview about the post shown in search engines. 
+
+## Item 12: Tags and Categories
+Update Tags and Categories for the post with key terms.
 
 ## Finally
 Do a Thorough readthrough.
