@@ -7,15 +7,15 @@ Although Wordpress will keep saving drafts of your post, you can, at any time, c
 ## Common Problems and FAQs
 * [How to start a new blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-start-a-new-blog-post)
 * [What are the different types of code I can add to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#what-are-the-different-types-of-code-I-can-add-to-a-blog-post)
-* [How to add a Code Snippet to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-a-code-snippet-to-a-blog-post)
-* [How to add a Code Listing to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-a-code-listing-to-a-blog-post)
+* [How to add inline code in a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-inline-code-in-a-blog-post)
+* [How to add a Block Code to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-a-block-code-to-a-blog-post)
 * [How to add an Output Snippet to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-an-output-snippet-to-a-blog-post)
 * [How to resize the code editor to control the amount of code to display?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-resize-the-code-editor-to-control-the-amount-of-code-to-display)
 * [How to add an image to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-an-image-to-a-blog-post)
 * [How to add links to external resources?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-links-to-external-resources)
 * [How to select categories for a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-select-categories-for-a-blog-post)
 * [I could not find relevant categories for my blog post](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#i-could-not-find-relevant-categories-for-my-blog-post)
-* [How to highlight inline code in a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-highlight-inline-code-in-a-blog-post)
+
 * [How to add tables to a blog post?](https://github.com/spring-framework-guru/sfg-blog-posts/wiki/SFG-Post-Authoring-FAQs#how-to-add-tables-to-a-blog-post)
 
 #### How to start a new blog post?
@@ -25,48 +25,56 @@ To start a new blog post:
 
 #### What are the different types of code I can add to a blog post?
 There are three types of code that you can use in SFG Blog Posts:
+* **Inline Code**: Inline code are language keywords, class names, interface names, and method names that we use while writing content.
+* **Block Code**: Small piece of relevant code taken from the code file or the complete code of a file. For example, a dependency declaration of a pom.xml is a block code. Similarly, the complete pom.xml code is also a block code. The UI displays Block Code in a code display box with syntax highlight. 
+* **Output Snippet**: Output of applications and tools. For example, console output on running a program, output on the IntelliJ Terminal, and so on. You typically use Output Snippets when you want to highlight a part of the Output instead of adding a screenshot of it. Note that unlike Block Code, Output Snippets are not syntax highlighted.
+.
+#### How to add inline code in a blog post?
+To add inline code to a blog post:
+1. In the Visual Editor, click  the position you want to insert the inline code snippet
+2. Click on the Code Insert button on the upper right of the toolbar.
+3. Paste your snippet into the text-area.
+4. Select **Java** from the **Language** drop-down list.
+5. Select **Inline-Code** from the **Mode** drop-down list.
+6. Ensure that the **Left-Align-Indentation** checkbox is selected.
+7. Click **OK**.
+8. Click the formatted inline code in the Visual Editor, and then click the Code Settings button on the upper right of the toolbar.
+9. Ensure **Git** is selected from the **Theme** drop-down list.
+10. Click OK. The formatted inline code (that you can check by clicking Text (HTML)) should be in this format.  
+`<code class="EnlighterJSRAW" data-enlighter-language="java" data-enlighter-theme="git">Im inline Code</code>`
+11. Click the **Preview** button to ensure that the code snippet is being displayed as expected.
 
-* **Code Snippets**: Small piece of code taken from the code file. For example, a dependency declaration of a pom.xml is a code snippet. 
-* **Code Listing**: The complete code listing of a file. For example, the complete pom.xml is a Code Listing. Code Listings are not pasted directly in the WordPress Editor. Instead, you provide the GitHub link of the listing. This is to ensure that any later updates on the code listing get reflected in the blog post.
-* **Output Snippets**: Output of applications and tools. For example, console output on running a program, output on the IntelliJ Terminal, and so on. You typically use Output Snippets when you want to highlight a part of the Output instead of adding a screenshot of it. Note that unlike Code Snippets, Output Snippets are not syntax highlighted.
+#### How to add a Block Code to a blog post?
+To add a code block to a blog post:
+1. In the Visual Editor, click the position you want to insert the code block.
+2. Click on the Code Insert button on the upper right of the toolbar.
+3. Paste your code into the text-area.
+4. Select **Java** from the **Language** drop-down list.
+5. Select **Block-Code** from the **Mode** drop-down list.
+6. Ensure that the **Left-Align-Indentation** checkbox is selected.
+7. Click **OK**.
+8. Click the code box in the Visual Editor code display box, and then click the Code Settings button on the upper right of the toolbar.
+9. Ensure **Git** is selected from the **Theme** drop-down list.
+10. Click OK. The Code Block (that you can check by clicking Text (HTML)) should be in this format.  
+`<pre class="EnlighterJSRAW" data-enlighter-language="java" data-enlighter-theme="git">Im inline Code</pre>`
+11. Click the **Preview** button to ensure that the Block Code is being displayed as expected.
 
-#### How to add a Code Snippet to a blog post?
-To add a Code Snippet to a blog post:
-1. Click on the WordPress Editor where you want to insert the Code Snippet.
-2. Click the **Crayon** button.
-3. Paste the code snippet in the **Code** text box.
-4. Ensure **Default** is selected in the **Language** drop-down list, accept the other default settings, and click **Add**.
-5. Click the **Preview** button to ensure that the code snippet is being displayed as expected.
-
-#### How to add a Code Listing to a blog post?
-
-To add a Code Listing to a blog:
-1. Copy the github URL of the file. For example: `https://github.com/spring-framework-guru/sfg-blog-posts/blob/master/pom.xml`.
-2. In the URL, change `github.com` to `raw.github.com`.
-3. Delete `blob` in the URL.
-4. The update URL should be this.
-    `https://raw.github.com/spring-framework-guru/sfg-blog-posts/master/pom.xml`
-5. Click on the Wordpress Editor where you want to insert the Code Listing.
-6. Click the **Crayon** button.
-7. Copy the updated URL in the **URL** text field.
-8. Ensure **Default** is selected in the **Language** drop-down list, accept the other default settings, and click **Add**.
-9. Click the **Preview** button to ensure that the code snippet is being displayed as expected.
 #### How to add an Output Snippet to a blog post?
 To add an Output Snippet to a blog post:
-1. Click on the Wordpress Editor where you want to insert the Output Snippet.
-2. Click the **Crayon** button.
-3. Paste the output snippet in the** Code** text box.
-4. Click the **Don’t Highlight** checkbox at the top right of the Crayon Editor.
-5. Click the **Preview** button to ensure that the output snippet is being displayed as expected _without syntax highlighting_.
-#### How to resize the code editor to control the amount of code to display?
-At times you might need to add code having a large number of lines. In such scenarios, you can specify the height of the code display box so that the code is not displayed in entirety on the Web page. Instead, users can scroll to view the code.
-The standard maximum height of the code display box is 500 pixels.
+1. In the Visual Editor, click the position you want to insert the output snippet.
+2. Click on the Code Insert button on the upper right of the toolbar.
+3. Paste your output snippet into the text-area.
+4. Select **Java** from the **Language** drop-down list.
+5. Select **Block-Code** from the **Mode** drop-down list.
+6. Ensure that the **Left-Align-Indentation** checkbox is selected.
+7. Click **OK**.
+8. Click the output snippet in the Visual Editor code display box, and then click the Code Settings button on the upper right of the toolbar.
+9. Ensure **Git** is selected from the **Theme** drop-down list.
+10. Unselect the **Show Linenumbers** check-box.
+10. Click OK. The Output Snippet (that you can check by clicking Text (HTML)) should be in this format.  
+`<pre class="EnlighterJSRAW" data-enlighter-language="java" data-enlighter-theme="git" data-enlighter-linenumbers="false">Im Output Code Snippet</pre>`
+11. Click the **Preview** button to ensure that the Output Snippet is being displayed as expected.
 
-To resize the code display box:
-1. After adding your code in the Crayon Editor, scroll down to the **Settings** section.
-2. In the **Metrics** field, select the **Height** checkbox and accept the other default settings.
-3. Click **Add**.
-4. Click the **Preview** button to ensure that the code is being displayed as expected.
 
 #### How to add an image to a blog post?
 To add an image to a blog post:
@@ -110,11 +118,8 @@ To add a category:
 7. Click the **Preview** button.
 8. On the page preview, ensure that the selected category(s) are displayed below the post title.
 
-#### How to highlight inline code in a blog post?
 
-In a blog post, Inline code, class names, method names, keywords, and so on should be highlighted using this <span> tag. 
 
-`<span class="theme:classic lang:default decode:true crayon-inline">LinkedList</span>`
 #### How to add tables to a blog post?
 You can use the [table], [table_tr], [table_td] constructs to add a table to a blog post.  
 Example:  
