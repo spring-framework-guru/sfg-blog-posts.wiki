@@ -1,6 +1,6 @@
 ## Item 1: Check Headings
 
-Ensure headings are structured with HTML semantic heading tags. In a post, the title goes in <h1> heading. So your post content is structured starting from <h2>. _Ensure all headings are in title case_.
+Ensure headings are structured with HTML semantic heading tags. In a post, the title goes in h1 heading. So your post content is structured starting from h2. Ensure all headings are in title case_.
 
 ## Item 2: Check Inline Code  
 Ensure all inline code are properly formatted. Inline code language should Be Java and the theme should be Git.  
